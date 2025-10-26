@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <h1>🖤 StreetStyle by Juan Andrés</h1>
+<p class="slogan">Ropa urbana con actitud</p>
+
+<!-- Filtro de categorías -->
+<div class="filtro">
+  <label for="categoria">Filtrar por categoría:</label>
+  <select id="categoria">
+    <option value="todos">Todos</option>
+    <option value="Hoodies">🧥 Hoodies</option>
+    <option value="Gorras">🧢 Gorras</option>
+    <option value="Busos oversize">👕 Busos Oversize</option>
+  </select>
+</div>
+
+<!-- Contenedor de productos -->
+<section id="productos"></section>
+
+<!-- Carrito -->
+<section class="carrito">
+  <h2>🛍️ Carrito de compras</h2>
+  <ul id="lista-carrito"></ul>
+  
+  <div class="totales">
+    <p>Subtotal: <strong id="subtotal-text">$0,00</strong></p>
+    <p>Impuestos: <strong id="impuestos-text">$0,00</strong></p>
+    <p>Total: <strong id="total-text">$0,00</strong></p>
+  </div>
+
+  <div class="acciones">
+    <button id="btn-vaciar" class="vaciar">🧼 Vaciar</button>
+  </div>
+
+  <div id="paypal-button-container" style="margin-top:20px;display:none;"></div>
+</section>
+
+<!-- SDK de PayPal (modo sandbox de prueba) -->
+<script src="https://www.paypal.com/sdk/js?client-id=sb&currency=COP"></script>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
